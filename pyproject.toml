@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jobbot"
+version = "0.1.0"
+description = "Reads company career feeds, filters jobs and sends matches to Telegram"
+requires-python = ">=3.12"
+dependencies = [
+    "defusedxml>=0.7",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "PyYAML>=6.0",
+    "requests>=2.32",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["jobbot", "jobbot.sources"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

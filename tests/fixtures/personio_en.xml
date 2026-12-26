@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workzag-jobs>
+  <position>
+    <id>201</id>
+    <office>München</office>
+    <additionalOffices><office>Berlin</office></additionalOffices>
+    <name>Data Analytics (m/w/d)</name>
+    <jobDescriptions></jobDescriptions>
+    <employmentType>intern</employmentType>
+    <schedule>part-time</schedule>
+    <createdAt>2026-06-19T11:29:29+00:00</createdAt>
+    <applyUrl>https://beispiel.jobs.personio.de/job/201</applyUrl>
+  </position>
+  <position>
+    <id>202</id>
+    <name>Office Manager</name>
+    <jobDescriptions>
+      <jobDescription><name>Tasks</name><value><![CDATA[<p>Run the office.</p>]]></value></jobDescription>
+    </jobDescriptions>
+  </position>
+  <position><office>Berlin</office></position>
+</workzag-jobs>

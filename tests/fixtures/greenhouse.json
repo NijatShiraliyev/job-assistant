@@ -1,0 +1,11 @@
+{"jobs": [
+  {"id": 101, "title": " Working Student - Machine Learning", "location": {"name": "Munich, Germany"},
+   "absolute_url": "https://example.com/jobs/101", "first_published": "2026-10-01T09:00:00-04:00",
+   "language": "en", "metadata": [{"name": "Employment Type", "value": "Fixed term"}],
+   "content": "&lt;p&gt;Build &lt;strong&gt;models&lt;/strong&gt; &amp;amp; tools.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Python&lt;/li&gt;&lt;/ul&gt;"},
+  {"id": 102, "title": "Senior Backend Engineer", "location": {"name": "Munich, Germany"},
+   "absolute_url": "https://example.com/jobs/102", "first_published": "2026-10-02T09:00:00-04:00",
+   "language": "en", "metadata": null, "content": "&lt;p&gt;Lead the backend.&lt;/p&gt;"},
+  {"id": 103, "title": "Intern Operations", "location": null, "metadata": [{"name": "Employment Type", "value": null}]},
+  {"id": 104}
+]}

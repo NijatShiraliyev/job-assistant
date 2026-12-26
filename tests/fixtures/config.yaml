@@ -1,0 +1,18 @@
+companies:
+  - {name: Acme, source: greenhouse, token: acme, favorite: true}
+  - {name: Beispiel, source: personio, host: beispiel.jobs.personio.de}
+
+job_types: [working student, Werkstudent, intern, internship, Praktikum]
+
+roles:
+  ml_ai: [AI, Machine Learning]
+  data: [Data, Analytics]
+  software: [Software, Backend]
+
+locations:
+  cities: [Munich, München]
+  remote_countries: [Germany, Deutschland]
+
+languages: [de, en]
+
+exclude_title_words: [Senior, Lead, Head]
